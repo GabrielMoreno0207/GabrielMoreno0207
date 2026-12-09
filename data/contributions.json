@@ -1,9 +1,9 @@
 {
  "user": "GabrielMoreno0207",
- "generated_at": "2026-12-08T18:33:25+00:00",
+ "generated_at": "2026-12-09T21:06:43+00:00",
  "range": {
   "from": "2025-12-07",
-  "to": "2026-12-08"
+  "to": "2026-12-09"
  },
  "days": [
   {
@@ -1838,21 +1838,26 @@
   },
   {
    "date": "2026-12-08",
+   "count": 1,
+   "level": 1
+  },
+  {
+   "date": "2026-12-09",
    "count": 0,
    "level": 0
   }
  ],
  "stats": {
-  "total": 307,
-  "active_days": 120,
+  "total": 308,
+  "active_days": 121,
   "max_level": 4,
   "best_day": {
    "date": "2026-09-21",
    "count": 21
   },
-  "current_streak": 6,
+  "current_streak": 7,
   "longest_streak": 55,
-  "avg_per_active_day": 2.6
+  "avg_per_active_day": 2.5
  },
  "months": {
   "2025-12": 0,
@@ -1867,6 +1872,6 @@
   "2026-09": 66,
   "2026-10": 63,
   "2026-11": 45,
-  "2026-12": 6
+  "2026-12": 7
  }
 }
